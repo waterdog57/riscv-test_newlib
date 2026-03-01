@@ -20,6 +20,7 @@ int main(void){
     uint8_t *test = NULL;
 
     test = (uint8_t*)malloc( sizeof(uint8_t) * 16 );
+    *(test) = 0x66;
 
     free(test);
 
